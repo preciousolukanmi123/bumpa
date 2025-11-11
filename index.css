@@ -1,0 +1,174 @@
+.navBar {
+    width: 100%;
+    height: 65px;
+    background-color: #454545;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navBar a {
+    color: white;
+    font-weight: bold;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+.bar {
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bar img {
+    cursor: pointer;
+}
+.book {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    cursor: pointer;
+}
+.but {
+    border: 2px solid green;
+    color: green;
+    background-color: white;
+    width: 130px;
+    height: 50px;
+    border-radius: 10px;
+    margin-left: -10px;
+    cursor: pointer;
+}
+.butt {
+    border: none;
+    background-color: green;
+    color: white;
+    width: 130px;
+    height: 50px;
+    border-radius: 10px;
+    margin-left: -30px;
+    cursor: pointer;
+}
+.butt:hover {
+    background-color: rgb(2, 109, 2);
+    border: green;
+}
+.solute {
+    width: 470px;
+    height: 465px;
+    background-color: #ebe5e5;
+    border: none;
+    top: 30px;
+    border-radius: 20px;
+    position: absolute;
+    margin-left: -30px;
+    display: none;
+    padding: 10px 5px;
+}
+.solution {
+    position: relative;
+}
+.solution:hover .solute {
+    display: block;
+}
+.globe {
+    width: 30px;
+    height: 30px;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+
+.glo {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+.glo:hover {
+    background-color: rgb(114, 114, 114, 0.5);
+    width: 400px;
+   border-radius: 20px;
+   align-self: center;
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    line-height: 0.2px;
+    margin-top: 10px;
+}
+.per {
+    font-size: 18px;
+    font-weight: bold;
+}
+.busy {
+    width: 470px;
+    height: 440px;
+    background-color: #ebe5e5;
+    border: none;
+    top: 30px;
+    border-radius: 20px;
+    position: absolute;
+    margin-left: -430px;
+    display: none;
+    padding: 10px 5px;
+}
+.learn {
+    position: relative;
+}
+.learn:hover .busy {
+    display: block;
+}
+.type {
+    position: relative;
+}
+.type:hover .of {
+    display: block;
+}
+.of {
+    width: 440px;
+    height: 320px;
+    background-color: #ebe5e5;
+    border: none;
+    top: 30px;
+    border-radius: 20px;
+    position: absolute;
+    margin-left: -330px;
+    display: none;
+    padding: 10px 5px;
+}
+.compand {
+    position: relative;
+}
+.cop {
+    width: 440px;
+    height: 160px;
+    background-color: #ebe5e5;
+    border: none;
+    top: 50px;
+    border-radius: 20px;
+    position: absolute;
+    display: none;
+    padding: 10px 5px;
+}
+.compand:hover .cop {
+    display: block;
+}
+.rotate {
+    transition: 0.4s ease;
+}
+.rotate:hover {
+    transform: rotate(180deg);
+}
+.solution:hover {
+    background-color: rgba(202, 202, 255, 0.5);
+}
+.learn:hover {
+    background-color: rgba(202, 202, 255, 0.5);
+}
+.type:hover {
+    background-color: rgba(202, 202, 255, 0.5);
+}
+.compand:hover {
+    background-color: rgba(202, 202, 255, 0.5);
+}
